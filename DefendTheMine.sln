@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DefendTheMine", "DefendTheMine\DefendTheMine.csproj", "{FBC361A3-90B5-456F-91D2-EBD01DED6859}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBC361A3-90B5-456F-91D2-EBD01DED6859}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBC361A3-90B5-456F-91D2-EBD01DED6859}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBC361A3-90B5-456F-91D2-EBD01DED6859}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBC361A3-90B5-456F-91D2-EBD01DED6859}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54579AF0-097F-4DE0-B649-0A32A9DD7C8D}
+	EndGlobalSection
+EndGlobal
